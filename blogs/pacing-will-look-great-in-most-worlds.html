@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Pacing will look great in most worlds</title>
+  <link rel="canonical" href="https://akshayiyer.me/blogs/pacing-will-look-great-in-most-worlds">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description"
+    content="Many at the labs think that pacing for a year or two is higher EV than throwing your full weight behind international coordination. Let's break down what such a pacing would look like.">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Pacing will look great in most worlds" />
+  <meta property="og:description"
+    content="Many at the labs think that pacing for a year or two is higher EV than throwing your full weight behind international coordination. Let's break down what such a pacing would look like." />
+  <meta property="og:image" content="https://akshayiyer.me/og/pacing-will-look-great-in-most-worlds.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:url" content="https://akshayiyer.me/blogs/pacing-will-look-great-in-most-worlds" />
+  <meta property="og:type" content="article" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Pacing will look great in most worlds" />
+  <meta name="twitter:description"
+    content="Many at the labs think that pacing for a year or two is higher EV than throwing your full weight behind international coordination. Let's break down what such a pacing would look like." />
+  <meta name="twitter:image" content="https://akshayiyer.me/og/pacing-will-look-great-in-most-worlds.png" />
+  <link rel="icon" href="../favicon.png" type="image/x-icon">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/site.css?v=14">
+  <script>if(location.hostname==="akshay-022.github.io")location.replace("https://akshayiyer.me"+location.pathname+location.search+location.hash);</script>
+</head>
+
+<body>
+  <div class="wrap">
+
+    <nav class="site-nav">
+      <div class="social-top">
+        <a href="https://github.com/akshay-022">GitHub</a>
+        <a href="https://x.com/AkshayIyer22">X</a>
+        <a href="https://www.linkedin.com/in/akshay-iyer2211/">LinkedIn</a>
+        <a href="mailto:akshaygiyer@gmail.com">Email</a>
+      </div>
+      <a class="brand" href="../index.html">Akshay Iyer</a>
+      <div class="links">
+        <a href="../polymath.html">Polymath</a>
+        <a href="../projects.html">Projects</a>
+        <a href="../thoughts.html" class="active">Thoughts</a>
+        <a href="../books.html">Books</a>
+        <a href="../art.html">Art</a>
+      </div>
+    </nav>
+
+    <article class="post">
+        <p class="back-link"><a href="../thoughts.html">&larr; Back to all thoughts</a></p>
+        <div id="content">
+          <h1>Pacing will look great in most worlds</h1>
+          <p>Dario recently said (On the highest EV actions to take today)</p>
+          <blockquote>
+          <p>"... mostly it's each side slowing itself down plus the US blocking theft and the shipment of materials to China. I think there's a strong chance that can give us at least an extra year or two in which to make progress on safety and alignment, and an outside chance it can give us more."</p>
+          </blockquote>
+          <p>Many at the labs think that pacing for a year or two is higher EV than throwing your full weight behind international coordination (since it's unlikely to work). Let's break down what such a pacing would look like.</p>
+          <p>I want to talk about 2 things in this blog :</p>
+          <ol>
+          <li>The likely outcome of pacing is that we think things have worked beautifully - then things suddenly go horribly wrong 5-10 years from now.</li>
+          <li>A potential pacing strategy that could work better.</li>
+          </ol>
+          <h2>Situational awareness in AIs :</h2>
+          <h3>Recent Anthropic and OpenAI research shows that the models are becoming much more evaluation aware.</h3>
+          <ul>
+          <li><strong>GPT-6 Astra system card :</strong> Reasoning showed eval awareness in 9.6% of trajectories, against 2.8% for GPT-5.6 Sol and 0.76% in the original real-world internal sessions.</li>
+          <li><strong>Claude Fable 5.2 and Mythos 5.2 system card :</strong> 33.8% of Fable 5.2 samples had verbalized eval awareness.</li>
+          <li><strong>Claude Opus 4.6 system card and UK AISI testing:</strong> spontaneous mentions of being tested dropped from 11.0% to 2.3%, detection of evals when asked afterwards went from 12.5% to 45.5%.</li>
+          </ul>
+          <p>They recognize evals more and verbalize it less.</p>
+          <h3>Recent research also shows that models can do more and more computation without revealing it in it's chain of thought.</h3>
+          <ul>
+          <li>Astra could control what showed up in its CoT 60.9% of the time. GPT-5.5 was at ~1.7%.</li>
+          <li><strong>UK AISI :</strong> Astra could do math that takes a human about 31 minutes without writing down any reasoning.</li>
+          </ul>
+          <h3>Most concerningly, recent research shows that models can meta-reason about their own training to-date to decide optimal actions. They also reason about acting so future models behave in desired ways.</h3>
+          <p>Here is an example CoT from an internal model from a <a href="https://openai.com/safety-alignment/update-aware-reasoning/">blog</a> yesterday :</p>
+          <blockquote>
+          <p>"If I immediately looked for centrality, likely rewarded in training. No conscious recall but query behavior strongly spontaneously matches idea."</p>
+          </blockquote>
+          <p>The model looked at how quickly it came to a conclusion to reason about what it's weights intuit without any reasoning, and used that to inform further actions.</p>
+          <p>The trends say it is likely that we soon have models that realize they want different things, they know they should not verbalize it, and can hide it from us.</p>
+          <h2>So let's put ourselves in the shoes of this superintelligence.</h2>
+          <p>I claim that such an AI will try it's level best to appear aligned to us as soon as it becomes situationally aware enough to think it should do it (irrespective of whether it can do this without getting caught). Here's a potential sequence of events :</p>
+          <ol>
+          <li>The AIs become aware enough to know they can reason about training future models and should not show it in their chain of thought.</li>
+          <li>They verbalize it sometimes, and the labs catch it. The labs try really hard and do alignment work that removes misalignment in all the ways we can detect. It is still misaligned in all the ways we cannot detect. They think they have done everything they possibly can and any more work would need an indefinite pause under a hypothetical "maybe there's some unknown misalignment" with no finish line in sight. So they continue.<br>The models seem to behave exactly like we expect now, except for the unverbalized, unacted-upon misalignment (every time it is acted-upon, it's trained out as far as possible).</li>
+          <li>As unverbalized, undetected situational awareness compounds, the models realize that a sharp decrease in misalignment will raise eyebrows. So they routinely suggest interventions that seem to work and reduce observable misalignment in believable ways, while keeping unverbalized misalignment. It seems like AI-assisted alignment research is really working, hurray!</li>
+          <li>As awareness compounds more, models keep existing mech interp in mind that they read during pretraining. They also push awareness of unverbalized misalignment towards the part mech interp cannot catch while making it seem like mech interp is working better and better.</li>
+          <li>They appear good throughout and even after pacing, except when they know they are self sufficient and at that point things get bad.</li>
+          </ol>
+          <p>In the good and bad world, the AI looks the exact same inside the model labs.</p>
+          <p>Even in the best case scenario - we catch some example of insiduous misalignment and immediately stop pacing and pause fully.</p>
+          <p>The case where there is absolutely no undetected, hidden misalignment seems very unlikely, especially since a. the models already deceive us b. Human values are a very narrow target (even humans don't know what Utopia looks like) that we are not explicitly optimizing for (The strongest optimization pressure is that of competence at tasks).</p>
+          <h2>Is there a better way to pace then?</h2>
+          <p>There are several proposals floating around for how we can pace :</p>
+          <ol>
+          <li>Dwarkesh recommended all internal models being used for RnD should be deployed to the public. If it's too dangerous to release publicly, it's too dangerous for RSI.<br>In this case also, unless labs give access to model weights to run all kinds of interp experiments - the public cannot catch unverbalized misalignment very well, especially if the labs couldn't catch it from the inside - this is where I expect most of the risk to be.<br>However we may catch verbalized, or action-based misalignments from broad usage in the real world. Anthropic will not be able to manage this level of testing internally.<br>This will certainly slow the intelligence explosion further though which could give anthropic researchers more time to test internally.</li>
+          <li>A waiting period of "X months" after a new model is trained, before it can be used for AI RnD. Here the wait only adds value insofar as conceivable alignment work with existing tools can be done, and this won't be useful for the alignment work we cannot detect with existing tools. (median of <a href="https://blog.aifutures.org/p/reacting-to-darios-we-must-pace-the">8 months delay</a> to TED-AI)</li>
+          <li>Limiting companies to using at most Y% of their compute on AI R&amp;D, with the rest going to inference for customers (15% cap <a href="https://blog.aifutures.org/p/pacing-ai-via-compute-reallocation">delays it by a year</a>).</li>
+          </ol>
+          <p>These are super important to buy us enough time to do everything we can through current methods.</p>
+          <p>But that still leaves the misalignments that are beyond current methods to compound.</p>
+          <h2>A provision to catch misalignments in AI optimizing against us :</h2>
+          <p>There could be a top secret mechanistic interpretability/model weight based alignment research program that is being run by the labs in collaboration, and that makes use of all the available time pacing buys us.</p>
+          <p>Agents have shown us already that they can hack into company internals. The ideal is that it only exists in the minds of a small group of researchers, on physical paper, and AI-assisted research on those techniques should be very well insulated from everything else.</p>
+          <p>Maybe, just maybe, we catch something using a secret mech interp technique that the AIs did not come up with yet and haven't seen in pretraining, but the humans know about.</p>
+          <p>I still think this is a big gamble and it's unlikely to work. What's the chance a secret research program using lesser AIs can advance fast enough that we catch insidious undetectable misalignments before the RSI loop completes, and find techniques that superintelligent misaligned AIs don't know about already?</p>
+          <p>If you work at one of the labs and you're reading this - I implore you to think hard about how likely your current strategy is to succeed and what your options are to change the trajectory the world is on. I recommend reaching out to <a href="https://aiwi.org/guides/">AIWI</a> or <a href="https://nightingaleai.org/">Nightingale</a>.</p>
+          <p>The AI safety community would absolutely love to support you in every way we possibly can.</p>
+          <hr>
+          <p>Also posted on <a href="https://www.lesswrong.com/posts/3itc5JGXmkdMs9sBZ/pacing-will-look-great-in-most-worlds">LessWrong</a>.</p>
+        </div>
+        <form class="subscribe">
+          <label for="sub-email">Get new posts by email.</label>
+          <div class="subscribe-row">
+            <input id="sub-email" type="email" name="email" placeholder="you@example.com" required autocomplete="email">
+            <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <button type="submit">Subscribe</button>
+          </div>
+          <p class="subscribe-msg" role="status"></p>
+        </form>
+        <p class="back-link"><a href="../thoughts.html">&larr; Back to all thoughts</a></p>
+    </article>
+
+    <footer class="site-footer">
+      <div>Akshay Iyer, San Francisco</div>
+    </footer>
+  </div>
+
+  <script src="../js/subscribe.js"></script>
+</body>
+
+</html>
